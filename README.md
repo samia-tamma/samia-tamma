@@ -1,16 +1,16 @@
-## Hi there 👋
+# Samia Tamma
+**Développeuse .NET / Azure · plus de 10 ans d'expérience**
 
-<!--
-**samia-tamma/samia-tamma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je conçois et fais évoluer des applications web, de la conception à la mise en production.
 
-Here are some ideas to get you started:
+## Compétences
+- **Back-end :** C#, .NET, ASP.NET Core, Entity Framework, API REST
+- **Front-end :** Angular, TypeScript
+- **Données :** SQL Server, optimisation de procédures stockées
+- **DevOps :** Azure DevOps, Git, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projet en cours
+**FleetCare AI** : gestion d'incidents de parc automobile assistée par l'IA.
+
+## Contact
+samia.tamma@gmail.com
