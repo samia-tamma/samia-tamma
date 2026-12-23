@@ -10,7 +10,7 @@ Je conçois et fais évoluer des applications web, de la conception à la mise e
 - **DevOps :** Azure DevOps, Git, Docker
 
 ## Projet en cours
-**FleetCare AI** : gestion d'incidents de parc automobile assistée par l'IA.
+**FormaPlan** : Application de gestion de formations et d'inscriptions, développée en TDD.
 
 ## Contact
 samia.tamma@gmail.com
